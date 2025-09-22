@@ -2,7 +2,7 @@
 
 ## 预览
 
-![](https://i0.hdslb.com/bfs/new_dyn/d48c32bae3382363e5e024a71133bd3898845873.png)
+![](https://pic1.imgdb.cn/item/68d14f07c5157e1a8827998c.png)
 
 
 ## 打赏
