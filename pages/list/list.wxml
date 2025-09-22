@@ -1,0 +1,9 @@
+<!--pages/list/list.wxml--> 
+<nav-bar text="{{name}}"></nav-bar>
+<scroll-view scroll-y class="flex-1 overflow-y-auto w-750rpx" refresher-enabled="{{true}}" refresher-triggered="{{loading}}" bindrefresherrefresh="onRefresh" bindscrolltolower="onScrollToLower" type="list" bind:tap="goto">
+  <view wx:for="{{list}}" mark:id="{{item.id}}" mark:name="{{item.name}}" hover-class="active" class="w-338rpx ml-24rpx bg-white shadow inline-block box-border mt-24rpx p-24rpx rounded-32rpx text-center">
+    <image class="w-290rpx rounded-20rpx" src="{{item.pic}}" mode="widthFix" />
+    <text class="w-290rpx text-truncate block">{{item.name}}</text>
+  </view> 
+  <view wx:if="{{!hasMore}}" class="w-full text-center pt-24rpx pb-36rpx">没有更多数据了</view>
+</scroll-view>

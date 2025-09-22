@@ -1,0 +1,15 @@
+<!--components/card-today/card-today.wxml--> 
+<view class=" bg-white box-border flex justify-enenly shadow w-702rpx mt-24rpx py-24rpx px-36rpx rounded-24rpx">
+  <view class="w-174rpx  col items-center justify-around">
+    <text class="text-32rpx">{{title}}</text>
+    <view class="w-full bg-yellow box-border rounded-4 py-4rpx text-center" bindtap="init" hover-class="active" hover-stay-time="100">
+      <text>换一换</text>
+    </view>
+  </view>
+  <view class="w-420rpx ml-36rpx flex justify-between" bindtap="goto">
+    <view wx:for="{{list}}" class="w-132rpx" mark:id="{{item.id}}" mark:name="{{item.name}}" hover-class="active" hover-stay-time="200">
+      <image class="w-full rounded-2" src="{{item.pic}}" mode="widthFix" />
+      <text>{{item.name}}</text>
+    </view>
+  </view>
+</view>

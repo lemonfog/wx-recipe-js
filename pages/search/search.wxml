@@ -1,0 +1,16 @@
+<!--pages/search/search.wxml-->
+<nav-bar>
+  <input-search class="flex-1 h-36px" tip="想吃什么搜这里~" bindsubmit="submit"></input-search>
+</nav-bar>
+
+<scroll-view scroll-y class="flex-1 overflow-y-auto" refresher-enabled="{{true}}" refresher-triggered="{{loading}}" bindrefresherrefresh="onRefresh" bindscrolltolower="onScrollToLower" enable-flex type="list" bind:tap="goto">
+  <view wx:for="{{list}}" mark:id="{{item.id}}" mark:name="{{name}}" class="mx-24rpx w-702rpx px-24rpx py-12px box-border bg-white row items-center mb-24rpx rounded-12px">
+    <image class="w-120rpx rounded-10px mr-24rpx" src="{{item.pic}}" mode="widthFix"/>
+    <view class="w-480rpx ">
+      <view class="font-900">{{item.name}}</view>
+      <view>所需食材：{{item.shicai}}</view>
+    </view>
+    <image class="w-48rpx ml-20rpx" src="../../assets/img/icon_cate_go.png" mode="widthFix"/>
+  </view> 
+  <view wx:if="{{!hasMore}}" class="w-full text-center pt-12rpx pb-36rpx">没有更多数据了</view>
+</scroll-view>

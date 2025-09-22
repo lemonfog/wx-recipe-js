@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "input-search": "../../components/input-search/input-search"
+  }
+}

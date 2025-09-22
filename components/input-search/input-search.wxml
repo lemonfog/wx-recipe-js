@@ -1,0 +1,15 @@
+<!--components/input-search.wxml-->
+
+<view class="bg-white h-full rounded-80rpx px-16rpx py-4px box-border relative row items-center">
+  <image class="w-36rpx op-90 mr-8rpx" src="../../assets/svg/search.svg" mode="widthFix" />
+    <input type="text" class="bg-white flex-1" maxlength="20"
+     placeholder-style="font-size:24rpx" 
+     focus placeholder="{{tip}}" 
+     bindconfirm="submit"
+     bindinput="change"
+     disabled="{{!show}}"
+     />
+    <view wx:if="{{show}}" class="h-full px-16rpx text-24rpx row items-center" bind:tap="submit"  hover-class="active">
+       搜索 
+    </view> 
+</view>

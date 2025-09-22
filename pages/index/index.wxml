@@ -1,0 +1,30 @@
+<!--index.wxml-->
+<!-- rounded-b-100% -->
+<nav-bar back="{{false}}">
+  <input-search class="flex-1" show="{{false}}" bind:tap="gosearch" tip="搜索菜谱"></input-search>
+</nav-bar>
+<scroll-view scroll-y class="flex-1 overflow-y-auto ">
+  <view class="row wrap mx-24rpx flex-1  justify-between">
+    <!-- 702 家常菜 -->
+    <card-cate index="0" type="0" text="精粹家膳" url="/pages/list/list?id=702&name=精粹家膳"></card-cate>
+    <!-- 571 二人世界 -->
+    <card-cate index="1" type="0" text="甜蜜小食" url="/pages/list/list?id=571&name=甜蜜小食"></card-cate>
+    <!-- 303 私房菜 -->
+    <card-cate index="2" type="0" text="味旅私厨" url="/pages/list/list?id=303&name=味旅私厨"></card-cate>
+    <!-- 572 宴请 -->
+    <card-cate2 class="mr-15rpx" text="宴客聚会" url="/pages/list/list?id=572&name=宴客聚会"></card-cate2>
+    <view class="w-224rpx col">
+      <card-cate index="4" type="2" text="热搜榜" url="/pages/rank/search"></card-cate>
+      <card-cate index="5" type="2" text="全部菜谱" url="/pages/all/all"></card-cate>
+    </view>
+    <view>
+    </view>
+  </view>
+  <view class="mx-24rpx col mt-24rpx"> 
+    <text class="text-32rpx font-bold">今日菜谱</text> 
+    <card-today animation="{{animation1}}" class="op-scale-0" title="早餐" classId="{{705}}"></card-today>
+    <card-today animation="{{animation2}}" class="op-scale-0" title="午餐" classId="{{563}}"></card-today>
+    <card-today animation="{{animation3}}" class="op-scale-0" title="晚餐" classId="{{565}}"></card-today>
+  </view>
+  <view class="h-48rpx"></view>
+</scroll-view>

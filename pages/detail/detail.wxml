@@ -1,0 +1,35 @@
+<!--pages/recipe/detail.wxml-->
+<nav-bar class="absolute" text="{{name}}" showbg="{{false}}" backcolor="white"></nav-bar>
+
+<view class="w-750rpx h-460rpx relative z-1 mb-16rpx">
+  <image class="w-750rpx h-460rpx" src="{{pic}}" mode="aspectFill" />
+  <view class="absolute bottom-24rpx text-center left-0 right-0 text-white text-60rpx font-italic font-900">
+    {{name}}
+  </view>
+</view>
+<scroll-view wx:if="{{process}}" class="flex-1 overflow-y-auto font-bold" scroll-y>
+  <view class="shadow mx-24rpx rounded-24rpx bg-white p-24rpx mb-24rpx">
+    <text class="text-32rpx">食材准备</text>
+    <view class="bg-dark-7 p-12rpx row wrap text-center rounded-24rpx mt-20rpx">
+      <view wx:for="{{material}}" class="w-315rpx my-8rpx flex items-center">
+        <text class="w-157rpx inline-block text-gray">{{item.mname}}</text>
+        <text class="w-157rpx inline-block">{{item.amount}}</text>
+      </view>
+    </view>
+  </view>
+  <view class="shadow mx-24rpx rounded-24rpx bg-white p-24rpx mb-24rpx">
+    <text class="text-32rpx">制作步骤</text>
+    <view wx:for="{{process}}" class="bg-dark-7 px-32rpx py-24rpx rounded-24rpx mt-20rpx row">
+      <text class="w-40rpx">{{index+1}}</text>
+      <view class="w-550rpx">
+        <view class="mb-24rpx">
+          <text>{{item.pcontent}}</text>
+        </view>
+        <view class="text-center">
+          <image class="w-320rpx min-h-240rpx max-h-426rpx rounded-16rpx" src="{{item.pic}}" mode="widthFix" />
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="h-24rpx"></view>
+</scroll-view>

@@ -1,0 +1,16 @@
+{
+  "name": "wx-receipe-js",
+  "author": "lemonfog",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lemonfog/wx-receipe-js.git"
+  },
+  "scripts": {
+    "unocss": "unocss -w"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "unocss": "^66.1.0-beta.11",
+    "unocss-preset-weapp": "^66.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+<!--components/card/card.wxml-->
+<view class="shadow relative w-463rpx h-348rpx box-border mt-12rpx  col items-center justify-around bg-white rounded-32rpx" bind:tap="goto" hover-class="active" hover-stay-time="200">
+  <image class="absolute -right-1 top-0 w-348rpx h-236rpx" src="../../assets/img/icon_top_right_1.png" />
+  <image class="absolute left-0 bottom-0  w-116rpx h-112rpx" src="../../assets/img/icon_bottom_left_1.png" />
+  <image class="relative w-135rpx h-135rpx mt-24rpx" src="../../assets/img/icon_home_top_3.png" />
+  <text class="my-12rpx font-bold">{{text}}</text>
+</view>

@@ -1,0 +1,48 @@
+<!--pages/rank/search.wxml-->
+<!-- 
+  from-#f39c12/60 to-#f39c12:20
+  from-#bfa1ea/60 to-#bfa1ea/20
+  from-#ead78e/60 to-#ead78e/20
+ -->
+<nav-bar class="absolute z-10" backcolor="black" showbg="{{false}}"></nav-bar>
+
+<view class="w-full relative z-1">
+  <image class="w-750rpx" src="../../assets/img/img_top_head_bg.png" mode="widthFix" />
+  <view class="absolute bottom-30rpx left-60rpx">
+    <text class="text-80rpx font-italic font-900">热搜榜</text>
+    <view>Popular Search Ranking</view>
+  </view>
+</view>
+
+<view class="row items-end mx-48rpx justify-between mb-24rpx text-center " bind:tap="goto">
+  <view class="col w-200rpx h-300rpx items-center relative justify-end" mark:id="{{top[1].id}}" mark:name="{{top[1].name}}">
+    <image class="w-100rpx rounded-100rpx mb-12rpx" src="{{top[1].pic}}" mode="widthFix" />
+    <image class="w-100rpx mb-12rpx" src="../../assets/img/icon_top_no_2.png" mode="widthFix" />
+    <text class="text-truncate w-170rpx mb-24rpx">{{top[1].name}}</text>
+    <view class="bg-gradient-to-b from--f39c12-60 to--f39c12-20 h-240rpx absolute bottom-0 w-200rpx -z-1 rounded-40rpx"></view>
+  </view>
+  <view class="col w-200rpx h-340rpx items-center relative" mark:id="{{top[0].id}}" mark:name="{{top[0].name}}">
+    <image class="w-100rpx rounded-100rpx mb-12rpx" src="{{top[0].pic}}" mode="widthFix" />
+    <image class="w-100rpx mb-12rpx" src="../../assets/img/icon_top_no_1.png" mode="widthFix" />
+    <text class="text-truncate w-170rpx mb-24rpx">{{top[0].name}}</text>
+    <view class="bg-gradient-to-b from--bfa1ea-60 to--bfa1ea-20 h-280rpx absolute bottom-0 w-200rpx -z-1 rounded-40rpx"></view>
+  </view>
+  <view class="col w-200rpx h-300rpx items-center relative justify-end" mark:id="{{top[2].id}}" mark:name="{{top[2].name}}">
+    <image class="w-100rpx rounded-100rpx mb-12rpx" src="{{top[2].pic}}" mode="widthFix" />
+    <image class="w-100rpx mb-12rpx" src="../../assets/img/icon_top_no_3.png" mode="widthFix" />
+    <text class="text-truncate w-170rpx mb-24rpx">{{top[2].name}}</text>
+    <view class="bg-gradient-to-b from--ead78e-60 to--ead78e-20 h-240rpx absolute bottom-0 w-200rpx -z-1 rounded-40rpx"></view>
+  </view>
+</view>
+
+<scroll-view scroll-y class="flex-1 overflow-y-auto" type="list" bind:tap="goto">
+  <view wx:for="{{more}}" mark:id="{{item.id}}" mark:name="{{name}}" class=" mx-24rpx w-702rpx p-24rpx box-border bg-white row items-center mb-24rpx rounded-24rpx">
+    <image class="w-120rpx rounded-20rpx mr-24rpx" src="{{item.pic}}" mode="widthFix" />
+    <view class="w-480rpx ">
+      <view class="font-900">{{item.name}}</view>
+      <view>所需食材：{{item.shicai}}</view>
+    </view>
+    <image class="w-48rpx ml-20rpx" src="../../assets/img/icon_cate_go.png" mode="widthFix" />
+  </view>
+  <view class="h-24rpx"></view>
+</scroll-view>

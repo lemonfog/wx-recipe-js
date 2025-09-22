@@ -1,0 +1,17 @@
+<!--pages/all/all.wxml-->
+<nav-bar text="全部菜谱" showbg="{{false}}" class="bg-white"></nav-bar>
+<view class="flex-1 row overflow-y-auto" >
+  <scroll-view scroll-y class="w-174rpx text-center overflow-y-auto" bind:tap="click">
+    <view wx:for="{{cates}}" class="py-24rpx  {{active==item.id?'bg-white':''}}" mark:id="{{item.id}}" mark:name="{{item.name}}">
+      {{item.name}}
+    </view>
+    <view class="h-24rpx"></view>
+  </scroll-view>
+  <scroll-view scroll-y class="w-576rpx overflow-y-auto bg-white" bind:tap="goto">
+    <view wx:for="{{list}}"  mark:id="{{item.id}}" mark:name="{{item.name}}"
+     class="bg-dark-7 inline-block rounded-36rpx w-160rpx text-truncate box-border text-center py-12rpx my-12rpx ml-24rpx">
+      {{item.name}}
+    </view>
+    <view class="h-24rpx"></view>
+  </scroll-view>
+</view>

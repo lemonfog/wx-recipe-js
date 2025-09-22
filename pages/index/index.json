@@ -1,0 +1,8 @@
+{
+  "usingComponents": { 
+    "card-cate":"../../components/card-cate/card-cate",
+    "card-cate2":"../../components/card-cate2/card-cate2",
+    "card-today":"../../components/card-today/card-today",
+    "input-search": "../../components/input-search/input-search"
+  }
+}

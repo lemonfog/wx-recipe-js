@@ -1,0 +1,11 @@
+<!-- rounded-b-100% -->
+<view class="nav-bar w-750rpx box-border relative row items-center bg-yellow" style="{{innerPaddingRight}}; {{safeAreaTop}}">
+  <!-- <view wx:if="{{showbg}}" class="absolute -z-1 w-750rpx h-324rpx bg-yellow rounded-b-100-"></view> -->
+  <view class='nav-bar-left pl-30rpx relative z-10' wx:if="{{back}}" bindtap="back" hover-class="btn-active" hover-stay-time="100">
+    <image class="w-48rpx" src="../../assets/svg/left_{{backcolor}}.svg" mode="widthFix" />
+  </view>
+  <view class="px-12px h-44px box-border row justify-center items-center flex-1 text-32rpx text-bold">
+    <text wx:if="{{text}}" class="text-36rpx font-bold">{{text}}</text>
+    <slot wx:else></slot>
+  </view>
+</view>
