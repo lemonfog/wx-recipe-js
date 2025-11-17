@@ -1,5 +1,7 @@
 # 菜谱微信小程序
 
+![](https://i0.hdslb.com/bfs/article/4e6470b7ed3cf3f7aac6b9615ce57a2b98845873.jpg@1e_1c.webp)
+
 ## 预览
 
 ![](https://pic1.imgdb.cn/item/68d14f07c5157e1a8827998c.png)
