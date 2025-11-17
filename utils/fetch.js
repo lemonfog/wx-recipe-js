@@ -1,4 +1,4 @@
-const base = 'https://api.muxia.fun/'
+const base = 'https://test.muxia.fun/'
 
 export var token = ""; 
 
